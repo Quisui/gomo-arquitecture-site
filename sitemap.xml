@@ -101,16 +101,6 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-mazate/" />
 </url>
 <url>
-<loc>https://quisui.github.io/gomo-arquitecture-site/es/proyectos/bistro-positano/</loc>
-<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/bistro-positano/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/bistro-positano/" />
-</url>
-<url>
-<loc>https://quisui.github.io/gomo-arquitecture-site/en/proyectos/bistro-positano/</loc>
-<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/bistro-positano/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/bistro-positano/" />
-</url>
-<url>
 <loc>https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-los-arcos/</loc>
 <xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-los-arcos/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-los-arcos/" />
@@ -119,16 +109,6 @@
 <loc>https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-los-arcos/</loc>
 <xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-los-arcos/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-los-arcos/" />
-</url>
-<url>
-<loc>https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-cerezos/</loc>
-<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-cerezos/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-cerezos/" />
-</url>
-<url>
-<loc>https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-cerezos/</loc>
-<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-cerezos/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/casa-cerezos/" />
 </url>
 <url>
 <loc>https://quisui.github.io/gomo-arquitecture-site/es/proyectos/casa-obras-publicas/</loc>
@@ -159,5 +139,15 @@
 <loc>https://quisui.github.io/gomo-arquitecture-site/en/proyectos/otros-proyectos/</loc>
 <xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/otros-proyectos/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/otros-proyectos/" />
+</url>
+<url>
+<loc>https://quisui.github.io/gomo-arquitecture-site/es/proyectos/otras-remodelaciones/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/otras-remodelaciones/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/otras-remodelaciones/" />
+</url>
+<url>
+<loc>https://quisui.github.io/gomo-arquitecture-site/en/proyectos/otras-remodelaciones/</loc>
+<xhtml:link rel="alternate" hreflang="es" href="https://quisui.github.io/gomo-arquitecture-site/es/proyectos/otras-remodelaciones/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://quisui.github.io/gomo-arquitecture-site/en/proyectos/otras-remodelaciones/" />
 </url>
 </urlset>
